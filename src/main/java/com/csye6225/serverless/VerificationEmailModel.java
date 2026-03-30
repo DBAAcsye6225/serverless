@@ -7,11 +7,11 @@ public class VerificationEmailModel {
     private String firstName;
     private String lastName;
     private String token;
-    private Long tokenExpiry;
+    private String tokenExpiry;
 
     public VerificationEmailModel() {}
 
-    public VerificationEmailModel(String email, String firstName, String lastName, String token, Long tokenExpiry) {
+    public VerificationEmailModel(String email, String firstName, String lastName, String token, String tokenExpiry) {
         this.email = email;
         this.firstName = firstName;
         this.lastName = lastName;
@@ -57,11 +57,11 @@ public class VerificationEmailModel {
         this.token = token;
     }
 
-    public Long getTokenExpiry() {
+    public String getTokenExpiry() {
         return tokenExpiry;
     }
 
-    public void setTokenExpiry(Long tokenExpiry) {
+    public void setTokenExpiry(String tokenExpiry) {
         this.tokenExpiry = tokenExpiry;
     }
 
@@ -72,7 +72,7 @@ public class VerificationEmailModel {
                 ", firstName='" + firstName + '\'' +
                 ", lastName='" + lastName + '\'' +
                 ", token='" + token + '\'' +
-                ", tokenExpiry=" + tokenExpiry +
+                ", tokenExpiry='" + tokenExpiry + '\'' +
                 '}';
     }
 }

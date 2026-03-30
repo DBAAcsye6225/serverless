@@ -48,12 +48,14 @@ public class EmailVerificationHandler implements RequestHandler<SNSEvent, String
                         continue;
                     }
 
+                    // Record before send to prevent repeated retries for the same email.
+                    dynamoDBService.recordEmailSent(emailData.getEmail(), emailData.getToken());
+                    System.out.println("Recorded email in DynamoDB before SES send for: " + emailData.getEmail());
+
                     // Send verification email
                     boolean emailSent = sesEmailService.sendVerificationEmail(emailData);
 
                     if (emailSent) {
-                        // Record the send in DynamoDB
-                        dynamoDBService.recordEmailSent(emailData.getEmail(), emailData.getToken());
                         System.out.println("SUCCESS: Email verification sent to " + emailData.getEmail());
                     } else {
                         System.err.println("FAILED: Could not send email to " + emailData.getEmail());
