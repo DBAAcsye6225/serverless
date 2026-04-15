@@ -91,7 +91,7 @@ public class SESEmailService {
                                 <a href="%s" class="button">Verify Email Address</a>
                             </center>
                             <div class="warning">
-                                <strong>⏰ Important:</strong> This verification link expires in <strong>1 minute</strong>. If you don't verify within this time, you'll need to register again.
+                                <strong>⏰ Important:</strong> Th1is verification link expires in <strong>1 minute</strong>. If you don't verify within this time, you'll need to register again.
                             </div>
                             <p>If you didn't create this account, you can safely ignore this email.</p>
                         </div>
