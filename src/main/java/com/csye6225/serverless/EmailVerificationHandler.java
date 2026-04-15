@@ -35,7 +35,7 @@ public class EmailVerificationHandler implements RequestHandler<SNSEvent, String
             for (SNSEvent.SNSRecord record : event.getRecords()) {
                 try {
                     String snsMessage = record.getSNS().getMessage();
-                    System.out.println("Processing SNS message: " + snsMessage);
+                    System.out.println("Processing SNS message v2: " + snsMessage);
 
                     // Parse SNS message to VerificationEmailModel
                     VerificationEmailModel emailData = VerificationEmailModel.fromJson(snsMessage);
