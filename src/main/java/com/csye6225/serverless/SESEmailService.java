@@ -86,7 +86,7 @@ public class SESEmailService {
                         </div>
                         <div class="content">
                             <p>Hi %s %s,</p>
-                            <p>Thank you for registering with CSYE6225! To complete your registration and activate your account, please verify your email address by clicking the button below.</p>
+                            <p>Thank you for registering with CSYE6225! Welcome! To complete your registration and activate your account, please verify your email address by clicking the button below.</p>
                             <center>
                                 <a href="%s" class="button">Verify Email Address</a>
                             </center>
@@ -110,7 +110,7 @@ public class SESEmailService {
                 
                 Hi %s %s,
                 
-                Thank you for registering with CSYE6225! To complete your registration and activate your account, please verify your email address using the link below.
+                Thank you for registering with CSYE6225! Welcome! To complete your registration and activate your account, please verify your email address using the link below.
                 
                 Verification Link:
                 %s
